@@ -2,20 +2,21 @@
 
 azureml-cheatsheets は Markdown ベースで作成される静的サイトです。翻訳作業も基本的には Markdown 上で行います。
 
-## 0. Required Software
+## 開発環境の準備
+### 0. Required Software
 - Docker Desktop
 - Visual Studio Code
 - Remote Container 拡張機能
 - GitHub アカウント
 
-### 開発環境の準備
-## 1. コードを Clone (japanese-contrib-markdown ブランチ)
+
+### 1. コードを Clone (japanese-contrib-markdown ブランチ)
 
 ```bash
 git clone -b japanese-contrib-markdown https://github.com/konabuta/azureml-cheatsheets.git
 ```
 
-## 2. Remote Container 接続
+### 2. Remote Container 接続
 ローカルPCの Docker Desktop が起動していることを確認する。
 次に、VSCode のパレットより `Remote-Containers: Open Folder in Containers ...`  から `azureml-cheatsheets` フォルダを選択し Remote Container に接続する。
 
@@ -30,7 +31,7 @@ yarn run start -- --locale ja
 ```
 
 
-### 翻訳対象ドキュメント
+## 翻訳対象ドキュメント
 **各自担当するファイルの担当欄に名前を入れてください**
 - パス : `azureml-cheatsheets/website/i18n/ja/docusaurus-plugin-content-docs/current/cheatsheets/python/v1`
 - ファイル一覧
@@ -47,6 +48,6 @@ yarn run start -- --locale ja
 (Admin)
 - `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。
 
-### その他
+## その他
 - 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。
 - 冒頭の`このコンテンツはお使いの言語では利用できません。`は削除する。

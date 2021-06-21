@@ -2,7 +2,7 @@
 
 azureml-cheatsheets は Markdown ベースで作成される静的サイトです。翻訳作業も基本的には Markdown 上で行います。
 
-## 0 Required Software
+## 0. Required Software
 - Docker Desktop
 - Visual Studio Code
 - Remote Container 拡張機能
@@ -45,3 +45,7 @@ yarn run start -- --locale ja
 
 (Admin)
 - `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。
+
+### その他
+- 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。
+- 冒頭の`このコンテンツはお使いの言語では利用できません。`は削除する。

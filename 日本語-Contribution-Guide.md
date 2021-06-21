@@ -2,6 +2,8 @@
 
 azureml-cheatsheets は Markdown ベースで作成される静的サイトです。翻訳作業も基本的には Markdown 上で行います。
 
+<br>
+
 ## 開発環境の準備
 ### 0. Required Software
 - Docker Desktop
@@ -22,14 +24,14 @@ git clone -b japanese-contrib-markdown https://github.com/konabuta/azureml-cheat
 
 - 内部的には `.devcontainer/devcontainer.json` の `image` の Dockerイメージからコンテナを作成し、postCreateComand` のコマンドを実行し `website` フォルダの `package.json` を見て必要なパッケージをインストールしています。
 
-## 3. 開発サーバーの起動
+### 3. 開発サーバーの起動
 Docusaurus の開発サーバーは単一のロケールでしか起動できません。(本番は複数ロケールに対応)
 
 ```bash
 cd website
 yarn run start -- --locale ja
 ```
-
+<br>
 
 ## 翻訳対象ドキュメント
 **各自担当するファイルの担当欄に名前を入れてください**
@@ -48,6 +50,7 @@ yarn run start -- --locale ja
 (Admin)
 - `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。
 
+<br>
 ## その他
 - 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。
 - 冒頭の`このコンテンツはお使いの言語では利用できません。`は削除する。

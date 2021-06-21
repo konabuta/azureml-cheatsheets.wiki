@@ -1,6 +1,6 @@
 # Welcome !
 
-azureml-cheatsheets は Markdown ベースで作成される静的サイトです。翻訳作業も基本的には Markdown 上で行います。
+azureml-cheatsheets は docusaurus で構築された静的サイトです。基本的には Markdown を編集して翻訳作業を行います。
 
 <br>
 

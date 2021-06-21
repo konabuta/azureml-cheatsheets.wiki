@@ -9,7 +9,7 @@ azureml-cheatsheets は Markdown ベースで作成される静的サイトで�
 - GitHub アカウント
 
 ### 開発環境の準備
-## 1. コードを Clone
+## 1. コードを Clone (japanese-contrib-markdown ブランチ)
 
 ```bash
 git clone -b japanese-contrib-markdown https://github.com/konabuta/azureml-cheatsheets.git
@@ -30,6 +30,7 @@ yarn run start -- --locale ja
 
 
 ### 翻訳対象ドキュメント
+**各自担当するファイルの担当欄に名前を入れてください**
 - パス : `azureml-cheatsheets/website/i18n/ja/docusaurus-plugin-content-docs/current/cheatsheets/python/v1`
 - ファイル一覧
 

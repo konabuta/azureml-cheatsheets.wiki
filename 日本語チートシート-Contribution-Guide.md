@@ -17,4 +17,10 @@ git clone -b japanese-contrib-markdown https://github.com/konabuta/azureml-cheat
 ## 2. Remote Container 接続
 パレットより `Remote-Containers: Open Folder in Containers ...`  を選択し Remote Container に接続
 
-## 
+内部的には `.devcontainer/devcontainer.json` の `postCreateComand` にあるように `website` フォルダの `package.json` を見て必要なパッケージをインストールしています。
+
+## 3. 開発サーバーの起動
+Docusaurus の開発サーバーは単一のロケールでしか起動できません。(本番は複数ロケールに対応)
+
+```bash
+cd website

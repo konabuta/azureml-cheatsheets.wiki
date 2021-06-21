@@ -40,7 +40,7 @@ yarn run start -- --locale ja
 
 ### Branch 戦略
 (Translator)
-- `japanese-contrib-markdown` をベースに各自開発を進める
+- `japanese-contrib-markdown` をベースに各自開発を進める (新しいブランチを切りましょう)
 - `japanese-contrib-markdown` に対して Pull request を送る
 
 (Admin)

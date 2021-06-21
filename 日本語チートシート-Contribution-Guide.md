@@ -8,6 +8,7 @@ azureml-cheatsheets は Markdown ベースで作成される静的サイトで�
 - Remote Container 拡張機能
 - GitHub アカウント
 
+### 開発環境の準備
 ## 1. コードを Clone
 
 ```bash
@@ -24,3 +25,22 @@ Docusaurus の開発サーバーは単一のロケールでしか起動できま
 
 ```bash
 cd website
+yarn run start -- --locale ja
+```
+
+
+### 翻訳対象ドキュメント
+- パス : `azureml-cheatsheets/website/i18n/ja/docusaurus-plugin-content-docs/current/cheatsheets/python/v1`
+- ファイル一覧
+
+|  ファイル  |  コンテンツ  | 担当 |
+| ---- | ---- | ---- |
+|cheatsheet.md|||
+
+### Branch 戦略
+(Translator)
+- `japanese-contrib-markdown` をベースに各自開発を進める
+- `japanese-contrib-markdown` に対して Pull request を送る
+
+(Admin)
+- `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。

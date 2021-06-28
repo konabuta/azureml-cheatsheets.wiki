@@ -41,6 +41,8 @@ yarn run start -- --locale ja
 |  ファイル  |  コンテンツ  | 担当 |
 | ---- | ---- | ---- |
 |cheatsheet.md||Otaka|
+| ---- | ---- | ---- |
+||||
 
 ### Branch 戦略
 (Translator)

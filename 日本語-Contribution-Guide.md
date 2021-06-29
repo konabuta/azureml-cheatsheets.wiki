@@ -40,8 +40,9 @@ yarn run start -- --locale ja
 
 |  ファイル  |  コンテンツ  | 担当 |
 | ---- | ---- | ---- |
-|cheatsheet.md||Otaka|
+|cheatsheet.md||rsk800|
 |workspace.md|| @k14i |
+|ci-dev.md||rsk800|
 ||||
 
 ### Branch 戦略

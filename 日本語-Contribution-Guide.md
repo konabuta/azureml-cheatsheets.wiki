@@ -66,6 +66,7 @@ git checkout BRANCHNAME
 ※ 参考 : [プルリクエストをローカルでチェック アウトする](https://docs.github.com/ja/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/checking-out-pull-requests-locally)
 
 <br>
+
 ## その他
 - 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。
 - 冒頭の`このコンテンツはお使いの言語では利用できません。`は削除する。

@@ -42,7 +42,7 @@ yarn run start -- --locale ja
 | ---- | ---- | ---- |
 |cheatsheet.md||rsk800|
 |workspace.md|| @k14i |
-|ci-dev.md||rsk800|
+|installation.md||rsk800|
 ||||
 
 ### Branch 戦略

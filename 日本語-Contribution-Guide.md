@@ -40,9 +40,10 @@ yarn run start -- --locale ja
 
 |  ファイル  |  コンテンツ  | 担当 |
 | ---- | ---- | ---- |
-|cheatsheet.md||rsk800|
+|cheatsheet.md|Cheat Sheet|rsk800|
 |workspace.md|| @k14i |
-|installation.md||rsk800|
+|installation.md|Installation|rsk800|
+|script-run-config.md|Running Code in the Cloud|rsk800|
 ||||
 
 ### Branch 戦略

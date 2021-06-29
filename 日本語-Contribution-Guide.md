@@ -52,6 +52,10 @@ yarn run start -- --locale ja
 (Admin)
 - `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。
 
+
+### Pull Request のローカルでのチェックアウト
+https://docs.github.com/ja/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/checking-out-pull-requests-locally
+
 <br>
 ## その他
 - 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。

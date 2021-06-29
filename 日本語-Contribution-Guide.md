@@ -44,6 +44,7 @@ yarn run start -- --locale ja
 |workspace.md|| @k14i |
 |installation.md|Installation|rsk800|
 |script-run-config.md|Running Code in the Cloud|rsk800|
+|compute-targets.md|Compute Target|konabuta|
 ||||
 
 ### Branch 戦略

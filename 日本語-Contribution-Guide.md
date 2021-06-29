@@ -55,9 +55,16 @@ yarn run start -- --locale ja
 
 
 ### Pull Request のローカルでのチェックアウト
-https://docs.github.com/ja/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/checking-out-pull-requests-locally
+
+```shell
+git fetch origin pull/ID/head:BRANCHNAME   # ID は Pull Request の番号
+git checkout BRANCHNAME
+```
+
+※ 参考 : [プルリクエストをローカルでチェック アウトする](https://docs.github.com/ja/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/checking-out-pull-requests-locally)
 
 <br>
 ## その他
 - 基本的には[製品ドキュメント](https://docs.microsoft.com/ja-JP/azure/machine-learning/)の用語や言い回しと同等にする。
 - 冒頭の`このコンテンツはお使いの言語では利用できません。`は削除する。
+- 日本語と英語に間に半角スペースを入れる。(2021-06-29 追記)

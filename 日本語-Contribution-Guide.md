@@ -46,8 +46,7 @@ yarn run start -- --locale ja
 |script-run-config.md|Running Code in the Cloud|rsk800|
 |compute-targets.md|Compute Target|konabuta|
 |logging.md|Metrics|rsk800|
-|troubleshooting.md|Troubleshooting|k14i|
-|templates.md|Templates|k14i|
+|environment.md|Environment|k14i|
 ||||
 
 

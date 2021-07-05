@@ -41,12 +41,15 @@ yarn run start -- --locale ja
 |  ファイル  |  コンテンツ  | 担当 |
 | ---- | ---- | ---- |
 |cheatsheet.md|Cheat Sheet|rsk800|
-|workspace.md|| @k14i |
+|workspace.md||k14|
 |installation.md|Installation|rsk800|
 |script-run-config.md|Running Code in the Cloud|rsk800|
 |compute-targets.md|Compute Target|konabuta|
 |logging.md|Metrics|rsk800|
+|troubleshooting.md||k14i|
+|templates.md||k14i|
 ||||
+
 
 ### Branch 戦略
 (Translator)

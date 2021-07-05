@@ -57,7 +57,7 @@ yarn run start -- --locale ja
 
 (Admin)
 - `japanese-contrib-markdown` から不要なファイルを削除し、`japanese-contrib` にマージ。その後、本家 Azure/azureml-cheatsheeets に Pull Request を送る。
-- `japanese-main` を日本語 Web サイトの一時的なホスト用ブランチにする。
+- `japanese-main` (forked from `japanese-contrib-markdown`) を日本語 Web サイトの一時的なホスト用ブランチにする。
 
 ### Pull Request のローカルでのチェックアウト
 

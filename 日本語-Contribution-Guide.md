@@ -47,6 +47,7 @@ yarn run start -- --locale ja
 |compute-targets.md|Compute Target|konabuta|
 |logging.md|Metrics|rsk800|
 |environment.md|Environment|k14i|
+|distributed-training.md|Distributed GPU Training|rsk800|
 ||||
 
 

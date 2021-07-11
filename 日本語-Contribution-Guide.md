@@ -48,6 +48,7 @@ yarn run start -- --locale ja
 |logging.md|Metrics|rsk800|
 |environment.md|Environment|k14i|
 |distributed-training.md|Distributed GPU Training|rsk800|
+|run-history.md|Run History|k14i|
 ||||
 
 

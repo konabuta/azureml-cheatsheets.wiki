@@ -49,7 +49,7 @@ yarn run start -- --locale ja
 |environment.md|Environment|k14i|
 |distributed-training.md|Distributed GPU Training|rsk800|
 |run-history.md|Run History|k14i|
-||||
+|ci-dev|Developing on Azure ML|konabuta|
 
 
 ### Branch 戦略

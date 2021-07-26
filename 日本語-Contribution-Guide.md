@@ -50,6 +50,7 @@ yarn run start -- --locale ja
 |distributed-training.md|Distributed GPU Training|rsk800|
 |run-history.md|Run History|k14i|
 |ci-dev|Developing on Azure ML|konabuta|
+|data|Data||
 
 
 ### Branch 戦略

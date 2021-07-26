@@ -51,6 +51,8 @@ yarn run start -- --locale ja
 |run-history.md|Run History|k14i|
 |ci-dev|Developing on Azure ML|konabuta|
 |data|Data||
+|debugging|Debugging||
+|troubleshooting|Troubleshooting||
 
 
 ### Branch 戦略

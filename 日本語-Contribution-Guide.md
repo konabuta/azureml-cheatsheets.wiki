@@ -52,7 +52,7 @@ yarn run start -- --locale ja
 |ci-dev|Developing on Azure ML|konabuta|
 |data|Data|rsk800|
 |debugging|Debugging|rsk800|
-|troubleshooting|Troubleshooting||
+|troubleshooting|Troubleshooting|rsk800|
 
 
 ### Branch 戦略

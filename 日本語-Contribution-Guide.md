@@ -51,7 +51,7 @@ yarn run start -- --locale ja
 |run-history.md|Run History|k14i|
 |ci-dev|Developing on Azure ML|konabuta|
 |data|Data|rsk800|
-|debugging|Debugging||
+|debugging|Debugging|rsk800|
 |troubleshooting|Troubleshooting||
 
 

@@ -53,7 +53,7 @@ yarn run start -- --locale ja
 |data|Data|rsk800|
 |debugging|Debugging|rsk800|
 |troubleshooting|Troubleshooting|rsk800|
-
+|docker-build|Azure ML Containers||
 
 ### Branch 戦略
 (Translator)
